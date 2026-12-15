@@ -1,0 +1,186 @@
+{
+  "operators": "product",
+  "memberships": {
+    "impact": {
+      "Low": {
+        "type": "sigmoid",
+        "a": -0.12,
+        "c": 25
+      },
+      "Medium": {
+        "type": "gaussian",
+        "c": 50,
+        "sigma": 18
+      },
+      "High": {
+        "type": "sigmoid",
+        "a": 0.12,
+        "c": 75
+      }
+    },
+    "urgency": {
+      "Low": {
+        "type": "sigmoid",
+        "a": -1.2,
+        "c": 3
+      },
+      "Medium": {
+        "type": "bell",
+        "a": 2,
+        "b": 2,
+        "c": 5
+      },
+      "High": {
+        "type": "sigmoid",
+        "a": 1.2,
+        "c": 7
+      }
+    }
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "if": {
+        "and": [
+          {
+            "variable": "impact",
+            "term": "Low"
+          },
+          {
+            "variable": "urgency",
+            "term": "Low"
+          }
+        ]
+      },
+      "priority": 0
+    },
+    {
+      "id": "R2",
+      "if": {
+        "and": [
+          {
+            "variable": "impact",
+            "term": "Low"
+          },
+          {
+            "variable": "urgency",
+            "term": "Medium"
+          }
+        ]
+      },
+      "priority": 25
+    },
+    {
+      "id": "R3",
+      "if": {
+        "and": [
+          {
+            "variable": "impact",
+            "term": "Medium"
+          },
+          {
+            "variable": "urgency",
+            "term": "Low"
+          }
+        ]
+      },
+      "priority": 30
+    },
+    {
+      "id": "R4",
+      "if": {
+        "and": [
+          {
+            "variable": "impact",
+            "term": "Medium"
+          },
+          {
+            "variable": "urgency",
+            "term": "Medium"
+          }
+        ]
+      },
+      "priority": 50
+    },
+    {
+      "id": "R5",
+      "if": {
+        "or": [
+          {
+            "and": [
+              {
+                "variable": "impact",
+                "term": "Low"
+              },
+              {
+                "variable": "urgency",
+                "term": "High"
+              }
+            ]
+          },
+          {
+            "and": [
+              {
+                "variable": "impact",
+                "term": "High"
+              },
+              {
+                "variable": "urgency",
+                "term": "Low"
+              }
+            ]
+          }
+        ]
+      },
+      "priority": 57
+    },
+    {
+      "id": "R6",
+      "if": {
+        "or": [
+          {
+            "and": [
+              {
+                "variable": "impact",
+                "term": "Medium"
+              },
+              {
+                "variable": "urgency",
+                "term": "High"
+              }
+            ]
+          },
+          {
+            "and": [
+              {
+                "variable": "impact",
+                "term": "High"
+              },
+              {
+                "variable": "urgency",
+                "term": "Medium"
+              }
+            ]
+          }
+        ]
+      },
+      "priority": 82
+    },
+    {
+      "id": "R7",
+      "if": {
+        "and": [
+          {
+            "variable": "impact",
+            "term": "High"
+          },
+          {
+            "variable": "urgency",
+            "term": "High"
+          }
+        ]
+      },
+      "priority": 100
+    }
+  ]
+}

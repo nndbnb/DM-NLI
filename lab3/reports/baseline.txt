@@ -1,0 +1,697 @@
+Инцидент: INC-001
+Impact = 60.000; Urgency = 2.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.015
+  impact.Medium = 0.857
+  impact.High = 0.142
+  urgency.Low = 0.769
+  urgency.Medium = 0.165
+  urgency.High = 0.002
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.015; z = 0.000
+  (impact.Low И urgency.Low) = 0.015
+    impact.Low = 0.015
+    urgency.Low = 0.769
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.012; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.015; z = 25.000
+  (impact.Low И urgency.Medium) = 0.015
+    impact.Low = 0.015
+    urgency.Medium = 0.165
+  alpha*z = 0.369; alpha*z^2 = 9.234
+  Нормированный вес = 0.012; вклад WA = 0.296; вклад в RMS^2 = 7.392
+R3: активно; alpha = 0.769; z = 30.000
+  (impact.Medium И urgency.Low) = 0.769
+    impact.Medium = 0.857
+    urgency.Low = 0.769
+  alpha*z = 23.056; alpha*z^2 = 691.672
+  Нормированный вес = 0.615; вклад WA = 18.456; вклад в RMS^2 = 553.694
+R4: активно; alpha = 0.165; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.165
+    impact.Medium = 0.857
+    urgency.Medium = 0.165
+  alpha*z = 8.247; alpha*z^2 = 412.371
+  Нормированный вес = 0.132; вклад WA = 6.602; вклад в RMS^2 = 330.109
+R5: активно; alpha = 0.142; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.142
+    (impact.Low И urgency.High) = 0.002
+      impact.Low = 0.015
+      urgency.High = 0.002
+    (impact.High И urgency.Low) = 0.142
+      impact.High = 0.142
+      urgency.Low = 0.769
+  alpha*z = 8.086; alpha*z^2 = 460.874
+  Нормированный вес = 0.114; вклад WA = 6.473; вклад в RMS^2 = 368.937
+R6: активно; alpha = 0.142; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.142
+    (impact.Medium И urgency.High) = 0.002
+      impact.Medium = 0.857
+      urgency.High = 0.002
+    (impact.High И urgency.Medium) = 0.142
+      impact.High = 0.142
+      urgency.Medium = 0.165
+  alpha*z = 11.632; alpha*z^2 = 953.807
+  Нормированный вес = 0.114; вклад WA = 9.311; вклад в RMS^2 = 763.536
+R7: активно; alpha = 0.002; z = 100.000
+  (impact.High И urgency.High) = 0.002
+    impact.High = 0.142
+    urgency.High = 0.002
+  alpha*z = 0.247; alpha*z^2 = 24.726
+  Нормированный вес = 0.002; вклад WA = 0.198; вклад в RMS^2 = 19.794
+Сумма alpha = 1.249
+Сумма alpha*z = 51.637
+Сумма alpha*z^2 = 2552.684
+Priority (WA) = 41.336
+Priority (RMS) = 45.205
+
+Инцидент: INC-002
+Impact = 25.000; Urgency = 4.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.500
+  impact.Medium = 0.381
+  impact.High = 0.002
+  urgency.Low = 0.231
+  urgency.Medium = 0.941
+  urgency.High = 0.027
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.231; z = 0.000
+  (impact.Low И urgency.Low) = 0.231
+    impact.Low = 0.500
+    urgency.Low = 0.231
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.165; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.500; z = 25.000
+  (impact.Low И urgency.Medium) = 0.500
+    impact.Low = 0.500
+    urgency.Medium = 0.941
+  alpha*z = 12.500; alpha*z^2 = 312.500
+  Нормированный вес = 0.357; вклад WA = 8.930; вклад в RMS^2 = 223.248
+R3: активно; alpha = 0.231; z = 30.000
+  (impact.Medium И urgency.Low) = 0.231
+    impact.Medium = 0.381
+    urgency.Low = 0.231
+  alpha*z = 6.944; alpha*z^2 = 208.328
+  Нормированный вес = 0.165; вклад WA = 4.961; вклад в RMS^2 = 148.828
+R4: активно; alpha = 0.381; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.381
+    impact.Medium = 0.381
+    urgency.Medium = 0.941
+  alpha*z = 19.059; alpha*z^2 = 952.928
+  Нормированный вес = 0.272; вклад WA = 13.615; вклад в RMS^2 = 680.766
+R5: активно; alpha = 0.027; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.027
+    (impact.Low И urgency.High) = 0.027
+      impact.Low = 0.500
+      urgency.High = 0.027
+    (impact.High И urgency.Low) = 0.002
+      impact.High = 0.002
+      urgency.Low = 0.231
+  alpha*z = 1.516; alpha*z^2 = 86.414
+  Нормированный вес = 0.019; вклад WA = 1.083; вклад в RMS^2 = 61.733
+R6: активно; alpha = 0.027; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.027
+    (impact.Medium И urgency.High) = 0.027
+      impact.Medium = 0.381
+      urgency.High = 0.027
+    (impact.High И urgency.Medium) = 0.002
+      impact.High = 0.002
+      urgency.Medium = 0.941
+  alpha*z = 2.181; alpha*z^2 = 178.838
+  Нормированный вес = 0.019; вклад WA = 1.558; вклад в RMS^2 = 127.761
+R7: активно; alpha = 0.002; z = 100.000
+  (impact.High И urgency.High) = 0.002
+    impact.High = 0.002
+    urgency.High = 0.027
+  alpha*z = 0.247; alpha*z^2 = 24.726
+  Нормированный вес = 0.002; вклад WA = 0.177; вклад в RMS^2 = 17.664
+Сумма alpha = 1.400
+Сумма alpha*z = 42.447
+Сумма alpha*z^2 = 1763.734
+Priority (WA) = 30.324
+Priority (RMS) = 35.496
+
+Инцидент: INC-003
+Impact = 60.000; Urgency = 6.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.015
+  impact.Medium = 0.857
+  impact.High = 0.142
+  urgency.Low = 0.027
+  urgency.Medium = 0.941
+  urgency.High = 0.231
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.015; z = 0.000
+  (impact.Low И urgency.Low) = 0.015
+    impact.Low = 0.015
+    urgency.Low = 0.027
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.011; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.015; z = 25.000
+  (impact.Low И urgency.Medium) = 0.015
+    impact.Low = 0.015
+    urgency.Medium = 0.941
+  alpha*z = 0.369; alpha*z^2 = 9.234
+  Нормированный вес = 0.011; вклад WA = 0.281; вклад в RMS^2 = 7.032
+R3: активно; alpha = 0.027; z = 30.000
+  (impact.Medium И urgency.Low) = 0.027
+    impact.Medium = 0.857
+    urgency.Low = 0.027
+  alpha*z = 0.798; alpha*z^2 = 23.937
+  Нормированный вес = 0.020; вклад WA = 0.608; вклад в RMS^2 = 18.230
+R4: активно; alpha = 0.857; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.857
+    impact.Medium = 0.857
+    urgency.Medium = 0.941
+  alpha*z = 42.850; alpha*z^2 = 2142.492
+  Нормированный вес = 0.653; вклад WA = 32.633; вклад в RMS^2 = 1631.672
+R5: активно; alpha = 0.027; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.027
+    (impact.Low И urgency.High) = 0.015
+      impact.Low = 0.015
+      urgency.High = 0.231
+    (impact.High И urgency.Low) = 0.027
+      impact.High = 0.142
+      urgency.Low = 0.027
+  alpha*z = 1.516; alpha*z^2 = 86.414
+  Нормированный вес = 0.020; вклад WA = 1.155; вклад в RMS^2 = 65.811
+R6: активно; alpha = 0.231; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.231
+    (impact.Medium И urgency.High) = 0.231
+      impact.Medium = 0.857
+      urgency.High = 0.231
+    (impact.High И urgency.Medium) = 0.142
+      impact.High = 0.142
+      urgency.Medium = 0.941
+  alpha*z = 18.981; alpha*z^2 = 1556.439
+  Нормированный вес = 0.176; вклад WA = 14.455; вклад в RMS^2 = 1185.348
+R7: активно; alpha = 0.142; z = 100.000
+  (impact.High И urgency.High) = 0.142
+    impact.High = 0.142
+    urgency.High = 0.231
+  alpha*z = 14.185; alpha*z^2 = 1418.511
+  Нормированный вес = 0.108; вклад WA = 10.803; вклад в RMS^2 = 1080.305
+Сумма alpha = 1.313
+Сумма alpha*z = 78.699
+Сумма alpha*z^2 = 5237.027
+Priority (WA) = 59.935
+Priority (RMS) = 63.154
+
+Инцидент: INC-004
+Impact = 50.000; Urgency = 7.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.047
+  impact.Medium = 1.000
+  impact.High = 0.047
+  urgency.Low = 0.008
+  urgency.Medium = 0.500
+  urgency.High = 0.500
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.008; z = 0.000
+  (impact.Low И urgency.Low) = 0.008
+    impact.Low = 0.047
+    urgency.Low = 0.008
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.007; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.047; z = 25.000
+  (impact.Low И urgency.Medium) = 0.047
+    impact.Low = 0.047
+    urgency.Medium = 0.500
+  alpha*z = 1.186; alpha*z^2 = 29.641
+  Нормированный вес = 0.041; вклад WA = 1.023; вклад в RMS^2 = 25.584
+R3: активно; alpha = 0.008; z = 30.000
+  (impact.Medium И urgency.Low) = 0.008
+    impact.Medium = 1.000
+    urgency.Low = 0.008
+  alpha*z = 0.245; alpha*z^2 = 7.346
+  Нормированный вес = 0.007; вклад WA = 0.211; вклад в RMS^2 = 6.341
+R4: активно; alpha = 0.500; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.500
+    impact.Medium = 1.000
+    urgency.Medium = 0.500
+  alpha*z = 25.000; alpha*z^2 = 1250.000
+  Нормированный вес = 0.432; вклад WA = 21.578; вклад в RMS^2 = 1078.886
+R5: активно; alpha = 0.047; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.047
+    (impact.Low И urgency.High) = 0.047
+      impact.Low = 0.047
+      urgency.High = 0.500
+    (impact.High И urgency.Low) = 0.008
+      impact.High = 0.047
+      urgency.Low = 0.008
+  alpha*z = 2.703; alpha*z^2 = 154.087
+  Нормированный вес = 0.041; вклад WA = 2.333; вклад в RMS^2 = 132.994
+R6: активно; alpha = 0.500; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.500
+    (impact.Medium И urgency.High) = 0.500
+      impact.Medium = 1.000
+      urgency.High = 0.500
+    (impact.High И urgency.Medium) = 0.047
+      impact.High = 0.047
+      urgency.Medium = 0.500
+  alpha*z = 41.000; alpha*z^2 = 3362.000
+  Нормированный вес = 0.432; вклад WA = 35.387; вклад в RMS^2 = 2901.771
+R7: активно; alpha = 0.047; z = 100.000
+  (impact.High И urgency.High) = 0.047
+    impact.High = 0.047
+    urgency.High = 0.500
+  alpha*z = 4.743; alpha*z^2 = 474.259
+  Нормированный вес = 0.041; вклад WA = 4.093; вклад в RMS^2 = 409.337
+Сумма alpha = 1.159
+Сумма alpha*z = 74.876
+Сумма alpha*z^2 = 5277.333
+Priority (WA) = 64.626
+Priority (RMS) = 67.490
+
+Инцидент: INC-005
+Impact = 20.000; Urgency = 8.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.646
+  impact.Medium = 0.249
+  impact.High = 0.001
+  urgency.Low = 0.002
+  urgency.Medium = 0.165
+  urgency.High = 0.769
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.002; z = 0.000
+  (impact.Low И urgency.Low) = 0.002
+    impact.Low = 0.646
+    urgency.Low = 0.002
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.002; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.165; z = 25.000
+  (impact.Low И urgency.Medium) = 0.165
+    impact.Low = 0.646
+    urgency.Medium = 0.165
+  alpha*z = 4.124; alpha*z^2 = 103.093
+  Нормированный вес = 0.134; вклад WA = 3.349; вклад в RMS^2 = 83.733
+R3: активно; alpha = 0.002; z = 30.000
+  (impact.Medium И urgency.Low) = 0.002
+    impact.Medium = 0.249
+    urgency.Low = 0.002
+  alpha*z = 0.074; alpha*z^2 = 2.225
+  Нормированный вес = 0.002; вклад WA = 0.060; вклад в RMS^2 = 1.807
+R4: активно; alpha = 0.165; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.165
+    impact.Medium = 0.249
+    urgency.Medium = 0.165
+  alpha*z = 8.247; alpha*z^2 = 412.371
+  Нормированный вес = 0.134; вклад WA = 6.699; вклад в RMS^2 = 334.932
+R5: активно; alpha = 0.646; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.646
+    (impact.Low И urgency.High) = 0.646
+      impact.Low = 0.646
+      urgency.High = 0.769
+    (impact.High И urgency.Low) = 0.001
+      impact.High = 0.001
+      urgency.Low = 0.002
+  alpha*z = 36.802; alpha*z^2 = 2097.737
+  Нормированный вес = 0.524; вклад WA = 29.891; вклад в RMS^2 = 1703.803
+R6: активно; alpha = 0.249; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.249
+    (impact.Medium И urgency.High) = 0.249
+      impact.Medium = 0.249
+      urgency.High = 0.769
+    (impact.High И urgency.Medium) = 0.001
+      impact.High = 0.001
+      urgency.Medium = 0.165
+  alpha*z = 20.447; alpha*z^2 = 1676.644
+  Нормированный вес = 0.203; вклад WA = 16.607; вклад в RMS^2 = 1361.787
+R7: активно; alpha = 0.001; z = 100.000
+  (impact.High И urgency.High) = 0.001
+    impact.High = 0.001
+    urgency.High = 0.769
+  alpha*z = 0.136; alpha*z^2 = 13.585
+  Нормированный вес = 0.001; вклад WA = 0.110; вклад в RMS^2 = 11.034
+Сумма alpha = 1.231
+Сумма alpha*z = 69.830
+Сумма alpha*z^2 = 4305.656
+Priority (WA) = 56.717
+Priority (RMS) = 59.136
+
+Инцидент: INC-006
+Impact = 10.000; Urgency = 3.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.858
+  impact.Medium = 0.085
+  impact.High = 0.000
+  urgency.Low = 0.500
+  urgency.Medium = 0.500
+  urgency.High = 0.008
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.500; z = 0.000
+  (impact.Low И urgency.Low) = 0.500
+    impact.Low = 0.858
+    urgency.Low = 0.500
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.422; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.500; z = 25.000
+  (impact.Low И urgency.Medium) = 0.500
+    impact.Low = 0.858
+    urgency.Medium = 0.500
+  alpha*z = 12.500; alpha*z^2 = 312.500
+  Нормированный вес = 0.422; вклад WA = 10.539; вклад в RMS^2 = 263.479
+R3: активно; alpha = 0.085; z = 30.000
+  (impact.Medium И urgency.Low) = 0.085
+    impact.Medium = 0.085
+    urgency.Low = 0.500
+  alpha*z = 2.540; alpha*z^2 = 76.192
+  Нормированный вес = 0.071; вклад WA = 2.141; вклад в RMS^2 = 64.240
+R4: активно; alpha = 0.085; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.085
+    impact.Medium = 0.085
+    urgency.Medium = 0.500
+  alpha*z = 4.233; alpha*z^2 = 211.645
+  Нормированный вес = 0.071; вклад WA = 3.569; вклад в RMS^2 = 178.445
+R5: активно; alpha = 0.008; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.008
+    (impact.Low И urgency.High) = 0.008
+      impact.Low = 0.858
+      urgency.High = 0.008
+    (impact.High И urgency.Low) = 0.000
+      impact.High = 0.000
+      urgency.Low = 0.500
+  alpha*z = 0.465; alpha*z^2 = 26.520
+  Нормированный вес = 0.007; вклад WA = 0.392; вклад в RMS^2 = 22.360
+R6: активно; alpha = 0.008; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.008
+    (impact.Medium И urgency.High) = 0.008
+      impact.Medium = 0.085
+      urgency.High = 0.008
+    (impact.High И urgency.Medium) = 0.000
+      impact.High = 0.000
+      urgency.Medium = 0.500
+  alpha*z = 0.669; alpha*z^2 = 54.885
+  Нормированный вес = 0.007; вклад WA = 0.564; вклад в RMS^2 = 46.276
+R7: активно; alpha = 0.000; z = 100.000
+  (impact.High И urgency.High) = 0.000
+    impact.High = 0.000
+    urgency.High = 0.008
+  alpha*z = 0.041; alpha*z^2 = 4.096
+  Нормированный вес = 0.000; вклад WA = 0.035; вклад в RMS^2 = 3.453
+Сумма alpha = 1.186
+Сумма alpha*z = 20.448
+Сумма alpha*z^2 = 685.838
+Priority (WA) = 17.241
+Priority (RMS) = 24.047
+
+Инцидент: INC-007
+Impact = 40.000; Urgency = 9.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.142
+  impact.Medium = 0.857
+  impact.High = 0.015
+  urgency.Low = 0.001
+  urgency.Medium = 0.059
+  urgency.High = 0.917
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.001; z = 0.000
+  (impact.Low И urgency.Low) = 0.001
+    impact.Low = 0.142
+    urgency.Low = 0.001
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.001; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.059; z = 25.000
+  (impact.Low И urgency.Medium) = 0.059
+    impact.Low = 0.142
+    urgency.Medium = 0.059
+  alpha*z = 1.471; alpha*z^2 = 36.765
+  Нормированный вес = 0.052; вклад WA = 1.298; вклад в RMS^2 = 32.456
+R3: активно; alpha = 0.001; z = 30.000
+  (impact.Medium И urgency.Low) = 0.001
+    impact.Medium = 0.857
+    urgency.Low = 0.001
+  alpha*z = 0.022; alpha*z^2 = 0.671
+  Нормированный вес = 0.001; вклад WA = 0.020; вклад в RMS^2 = 0.593
+R4: активно; alpha = 0.059; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.059
+    impact.Medium = 0.857
+    urgency.Medium = 0.059
+  alpha*z = 2.941; alpha*z^2 = 147.059
+  Нормированный вес = 0.052; вклад WA = 2.596; вклад в RMS^2 = 129.823
+R5: активно; alpha = 0.142; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.142
+    (impact.Low И urgency.High) = 0.142
+      impact.Low = 0.142
+      urgency.High = 0.917
+    (impact.High И urgency.Low) = 0.001
+      impact.High = 0.015
+      urgency.Low = 0.001
+  alpha*z = 8.086; alpha*z^2 = 460.874
+  Нормированный вес = 0.125; вклад WA = 7.138; вклад в RMS^2 = 406.859
+R6: активно; alpha = 0.857; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.857
+    (impact.Medium И urgency.High) = 0.857
+      impact.Medium = 0.857
+      urgency.High = 0.917
+    (impact.High И urgency.Medium) = 0.015
+      impact.High = 0.015
+      urgency.Medium = 0.059
+  alpha*z = 70.274; alpha*z^2 = 5762.447
+  Нормированный вес = 0.757; вклад WA = 62.038; вклад в RMS^2 = 5087.081
+R7: активно; alpha = 0.015; z = 100.000
+  (impact.High И urgency.High) = 0.015
+    impact.High = 0.015
+    urgency.High = 0.917
+  alpha*z = 1.477; alpha*z^2 = 147.740
+  Нормированный вес = 0.013; вклад WA = 1.304; вклад в RMS^2 = 130.425
+Сумма alpha = 1.133
+Сумма alpha*z = 84.271
+Сумма alpha*z^2 = 6555.556
+Priority (WA) = 74.394
+Priority (RMS) = 76.074
+
+Инцидент: INC-008
+Impact = 80.000; Urgency = 5.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.001
+  impact.Medium = 0.249
+  impact.High = 0.646
+  urgency.Low = 0.083
+  urgency.Medium = 1.000
+  urgency.High = 0.083
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.001; z = 0.000
+  (impact.Low И urgency.Low) = 0.001
+    impact.Low = 0.001
+    urgency.Low = 0.083
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.001; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.001; z = 25.000
+  (impact.Low И urgency.Medium) = 0.001
+    impact.Low = 0.001
+    urgency.Medium = 1.000
+  alpha*z = 0.034; alpha*z^2 = 0.849
+  Нормированный вес = 0.001; вклад WA = 0.030; вклад в RMS^2 = 0.740
+R3: активно; alpha = 0.083; z = 30.000
+  (impact.Medium И urgency.Low) = 0.083
+    impact.Medium = 0.249
+    urgency.Low = 0.083
+  alpha*z = 2.495; alpha*z^2 = 74.855
+  Нормированный вес = 0.072; вклад WA = 2.175; вклад в RMS^2 = 65.248
+R4: активно; alpha = 0.249; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.249
+    impact.Medium = 0.249
+    urgency.Medium = 1.000
+  alpha*z = 12.468; alpha*z^2 = 623.381
+  Нормированный вес = 0.217; вклад WA = 10.867; вклад в RMS^2 = 543.372
+R5: активно; alpha = 0.083; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.083
+    (impact.Low И urgency.High) = 0.001
+      impact.Low = 0.001
+      urgency.High = 0.083
+    (impact.High И urgency.Low) = 0.083
+      impact.High = 0.646
+      urgency.Low = 0.083
+  alpha*z = 4.741; alpha*z^2 = 270.228
+  Нормированный вес = 0.072; вклад WA = 4.132; вклад в RMS^2 = 235.546
+R6: активно; alpha = 0.646; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.646
+    (impact.Medium И urgency.High) = 0.083
+      impact.Medium = 0.249
+      urgency.High = 0.083
+    (impact.High И urgency.Medium) = 0.646
+      impact.High = 0.646
+      urgency.Medium = 1.000
+  alpha*z = 52.944; alpha*z^2 = 4341.393
+  Нормированный вес = 0.563; вклад WA = 46.149; вклад в RMS^2 = 3784.194
+R7: активно; alpha = 0.083; z = 100.000
+  (impact.High И urgency.High) = 0.083
+    impact.High = 0.646
+    urgency.High = 0.083
+  alpha*z = 8.317; alpha*z^2 = 831.727
+  Нормированный вес = 0.072; вклад WA = 7.250; вклад в RMS^2 = 724.978
+Сумма alpha = 1.147
+Сумма alpha*z = 80.999
+Сумма alpha*z^2 = 6142.433
+Priority (WA) = 70.603
+Priority (RMS) = 73.172
+
+Инцидент: INC-009
+Impact = 35.000; Urgency = 9.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.231
+  impact.Medium = 0.707
+  impact.High = 0.008
+  urgency.Low = 0.001
+  urgency.Medium = 0.059
+  urgency.High = 0.917
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.001; z = 0.000
+  (impact.Low И urgency.Low) = 0.001
+    impact.Low = 0.231
+    urgency.Low = 0.001
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.001; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.059; z = 25.000
+  (impact.Low И urgency.Medium) = 0.059
+    impact.Low = 0.231
+    urgency.Medium = 0.059
+  alpha*z = 1.471; alpha*z^2 = 36.765
+  Нормированный вес = 0.055; вклад WA = 1.380; вклад в RMS^2 = 34.507
+R3: активно; alpha = 0.001; z = 30.000
+  (impact.Medium И urgency.Low) = 0.001
+    impact.Medium = 0.707
+    urgency.Low = 0.001
+  alpha*z = 0.022; alpha*z^2 = 0.671
+  Нормированный вес = 0.001; вклад WA = 0.021; вклад в RMS^2 = 0.630
+R4: активно; alpha = 0.059; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.059
+    impact.Medium = 0.707
+    urgency.Medium = 0.059
+  alpha*z = 2.941; alpha*z^2 = 147.059
+  Нормированный вес = 0.055; вклад WA = 2.761; вклад в RMS^2 = 138.028
+R5: активно; alpha = 0.231; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.231
+    (impact.Low И urgency.High) = 0.231
+      impact.Low = 0.231
+      urgency.High = 0.917
+    (impact.High И urgency.Low) = 0.001
+      impact.High = 0.008
+      urgency.Low = 0.001
+  alpha*z = 13.194; alpha*z^2 = 752.063
+  Нормированный вес = 0.217; вклад WA = 12.384; вклад в RMS^2 = 705.881
+R6: активно; alpha = 0.707; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.707
+    (impact.Medium И urgency.High) = 0.707
+      impact.Medium = 0.707
+      urgency.High = 0.917
+    (impact.High И urgency.Medium) = 0.008
+      impact.High = 0.008
+      urgency.Medium = 0.059
+  alpha*z = 57.945; alpha*z^2 = 4751.503
+  Нормированный вес = 0.663; вклад WA = 54.387; вклад в RMS^2 = 4459.725
+R7: активно; alpha = 0.008; z = 100.000
+  (impact.High И urgency.High) = 0.008
+    impact.High = 0.008
+    urgency.High = 0.917
+  alpha*z = 0.816; alpha*z^2 = 81.626
+  Нормированный вес = 0.008; вклад WA = 0.766; вклад в RMS^2 = 76.613
+Сумма alpha = 1.065
+Сумма alpha*z = 76.390
+Сумма alpha*z^2 = 5769.687
+Priority (WA) = 71.699
+Priority (RMS) = 73.589
+
+Инцидент: INC-010
+Impact = 100.000; Urgency = 10.000
+Операции: minmax
+Фаззификация:
+  impact.Low = 0.000
+  impact.Medium = 0.021
+  impact.High = 0.953
+  urgency.Low = 0.000
+  urgency.Medium = 0.025
+  urgency.High = 0.973
+Правила (активно, если alpha > 0 до округления):
+R1: активно; alpha = 0.000; z = 0.000
+  (impact.Low И urgency.Low) = 0.000
+    impact.Low = 0.000
+    urgency.Low = 0.000
+  alpha*z = 0.000; alpha*z^2 = 0.000
+  Нормированный вес = 0.000; вклад WA = 0.000; вклад в RMS^2 = 0.000
+R2: активно; alpha = 0.000; z = 25.000
+  (impact.Low И urgency.Medium) = 0.000
+    impact.Low = 0.000
+    urgency.Medium = 0.025
+  alpha*z = 0.003; alpha*z^2 = 0.077
+  Нормированный вес = 0.000; вклад WA = 0.003; вклад в RMS^2 = 0.077
+R3: активно; alpha = 0.000; z = 30.000
+  (impact.Medium И urgency.Low) = 0.000
+    impact.Medium = 0.021
+    urgency.Low = 0.000
+  alpha*z = 0.007; alpha*z^2 = 0.202
+  Нормированный вес = 0.000; вклад WA = 0.007; вклад в RMS^2 = 0.202
+R4: активно; alpha = 0.021; z = 50.000
+  (impact.Medium И urgency.Medium) = 0.021
+    impact.Medium = 0.021
+    urgency.Medium = 0.025
+  alpha*z = 1.055; alpha*z^2 = 52.774
+  Нормированный вес = 0.021; вклад WA = 1.056; вклад в RMS^2 = 52.809
+R5: активно; alpha = 0.000; z = 57.000
+  ((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low)) = 0.000
+    (impact.Low И urgency.High) = 0.000
+      impact.Low = 0.000
+      urgency.High = 0.973
+    (impact.High И urgency.Low) = 0.000
+      impact.High = 0.953
+      urgency.Low = 0.000
+  alpha*z = 0.013; alpha*z^2 = 0.730
+  Нормированный вес = 0.000; вклад WA = 0.013; вклад в RMS^2 = 0.731
+R6: активно; alpha = 0.025; z = 82.000
+  ((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium)) = 0.025
+    (impact.Medium И urgency.High) = 0.021
+      impact.Medium = 0.021
+      urgency.High = 0.973
+    (impact.High И urgency.Medium) = 0.025
+      impact.High = 0.953
+      urgency.Medium = 0.025
+  alpha*z = 2.047; alpha*z^2 = 167.838
+  Нормированный вес = 0.025; вклад WA = 2.048; вклад в RMS^2 = 167.948
+R7: активно; alpha = 0.953; z = 100.000
+  (impact.High И urgency.High) = 0.953
+    impact.High = 0.953
+    urgency.High = 0.973
+  alpha*z = 95.257; alpha*z^2 = 9525.741
+  Нормированный вес = 0.953; вклад WA = 95.320; вклад в RMS^2 = 9532.021
+Сумма alpha = 0.999
+Сумма alpha*z = 98.382
+Сумма alpha*z^2 = 9747.363
+Priority (WA) = 98.447
+Priority (RMS) = 98.761
+
+Рейтинг по WA (при равенстве — порядок входных данных):
+| Место | ID | Impact | Urgency | WA | RMS |
+| --- | --- | --- | --- | --- | --- |
+| 1 | INC-010 | 100.000 | 10.000 | 98.447 | 98.761 |
+| 2 | INC-007 | 40.000 | 9.000 | 74.394 | 76.074 |
+| 3 | INC-009 | 35.000 | 9.000 | 71.699 | 73.589 |
+| 4 | INC-008 | 80.000 | 5.000 | 70.603 | 73.172 |
+| 5 | INC-004 | 50.000 | 7.000 | 64.626 | 67.490 |
+| 6 | INC-003 | 60.000 | 6.000 | 59.935 | 63.154 |
+| 7 | INC-005 | 20.000 | 8.000 | 56.717 | 59.136 |
+| 8 | INC-001 | 60.000 | 2.000 | 41.336 | 45.205 |
+| 9 | INC-002 | 25.000 | 4.000 | 30.324 | 35.496 |
+| 10 | INC-006 | 10.000 | 3.000 | 17.241 | 24.047 |
+
+Рейтинг по RMS (при равенстве — порядок входных данных):
+| Место | ID | Impact | Urgency | WA | RMS |
+| --- | --- | --- | --- | --- | --- |
+| 1 | INC-010 | 100.000 | 10.000 | 98.447 | 98.761 |
+| 2 | INC-007 | 40.000 | 9.000 | 74.394 | 76.074 |
+| 3 | INC-009 | 35.000 | 9.000 | 71.699 | 73.589 |
+| 4 | INC-008 | 80.000 | 5.000 | 70.603 | 73.172 |
+| 5 | INC-004 | 50.000 | 7.000 | 64.626 | 67.490 |
+| 6 | INC-003 | 60.000 | 6.000 | 59.935 | 63.154 |
+| 7 | INC-005 | 20.000 | 8.000 | 56.717 | 59.136 |
+| 8 | INC-001 | 60.000 | 2.000 | 41.336 | 45.205 |
+| 9 | INC-002 | 25.000 | 4.000 | 30.324 | 35.496 |
+| 10 | INC-006 | 10.000 | 3.000 | 17.241 | 24.047 |

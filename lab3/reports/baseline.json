@@ -1,0 +1,2572 @@
+[
+  {
+    "incident": {
+      "id": "INC-001",
+      "impact": 60.0,
+      "urgency": 2.0,
+      "description": "Некорректное отображение внутреннего информационного портала",
+      "justification": "Ошибка оформления видна многим, но содержание доступно; достаточно переключить тему. Исправление может подождать.",
+      "total_users": 2000,
+      "affected_users": 1200
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.014774031693273055,
+        "Medium": 0.8569968914352789,
+        "High": 0.14185106490048782
+      },
+      "urgency": {
+        "Low": 0.7685247834990175,
+        "Medium": 0.16494845360824734,
+        "High": 0.0024726231566347748
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.014774031693273055,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.014774031693273055,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.7685247834990175,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.014774031693273055,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.011826831867146613,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.014774031693273055,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.014774031693273055,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.16494845360824734,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.014774031693273055,
+        "priority": 25.0,
+        "weighted": 0.3693507923318264,
+        "weighted_square": 9.23376980829566,
+        "weight": 0.011826831867146613,
+        "wa_contribution": 0.2956707966786653,
+        "rms_square_contribution": 7.391769916966633
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.7685247834990175,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.7685247834990175,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.7685247834990175,
+        "priority": 30.0,
+        "weighted": 23.055743504970525,
+        "weighted_square": 691.6723051491158,
+        "weight": 0.61521550710607,
+        "wa_contribution": 18.4564652131821,
+        "rms_square_contribution": 553.693956395463
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.16494845360824734,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.16494845360824734,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.16494845360824734,
+        "priority": 50.0,
+        "weighted": 8.247422680412367,
+        "weighted_square": 412.37113402061834,
+        "weight": 0.13204368774021413,
+        "wa_contribution": 6.602184387010706,
+        "rms_square_contribution": 330.10921935053534
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.14185106490048782,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.0024726231566347748,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.014774031693273055,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.0024726231566347748,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.14185106490048782,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.14185106490048782,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.7685247834990175,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.14185106490048782,
+        "priority": 57.0,
+        "weighted": 8.085510699327806,
+        "weighted_square": 460.87410986168493,
+        "weight": 0.1135538849234798,
+        "wa_contribution": 6.472571440638348,
+        "rms_square_contribution": 368.9365721163859
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.14185106490048782,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.0024726231566347748,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.8569968914352789,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.0024726231566347748,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.14185106490048782,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.14185106490048782,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.16494845360824734,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.14185106490048782,
+        "priority": 82.0,
+        "weighted": 11.631787321840001,
+        "weighted_square": 953.8065603908801,
+        "weight": 0.1135538849234798,
+        "wa_contribution": 9.311418563725343,
+        "rms_square_contribution": 763.5363222254782
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.0024726231566347748,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.14185106490048782,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.0024726231566347748,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0024726231566347748,
+        "priority": 100.0,
+        "weighted": 0.24726231566347748,
+        "weighted_square": 24.72623156634775,
+        "weight": 0.0019793715724630485,
+        "wa_contribution": 0.19793715724630484,
+        "rms_square_contribution": 19.793715724630484
+      }
+    ],
+    "alpha_sum": 1.2491960534514215,
+    "weighted_sum": 51.637077314546005,
+    "weighted_square_sum": 2552.6841107969426,
+    "wa": 41.33624755848147,
+    "rms": 45.20466298657097
+  },
+  {
+    "incident": {
+      "id": "INC-002",
+      "impact": 25.0,
+      "urgency": 4.0,
+      "description": "Сбои печати в одном подразделении",
+      "justification": "Из 80 пользователей сервиса печати подразделения затронуты 20. Можно печатать на соседнем этаже, основной процесс сохраняется.",
+      "total_users": 80,
+      "affected_users": 20
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.5,
+        "Medium": 0.3811713860529925,
+        "High": 0.0024726231566347748
+      },
+      "urgency": {
+        "Low": 0.23147521650098238,
+        "Medium": 0.9411764705882353,
+        "High": 0.02659699357686586
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.23147521650098238,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.5,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.23147521650098238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.23147521650098238,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.16536443054178926,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.5,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.5,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.9411764705882353,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.5,
+        "priority": 25.0,
+        "weighted": 12.5,
+        "weighted_square": 312.5,
+        "weight": 0.35719683740113806,
+        "wa_contribution": 8.929920935028452,
+        "rms_square_contribution": 223.24802337571128
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.23147521650098238,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.3811713860529925,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.23147521650098238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.23147521650098238,
+        "priority": 30.0,
+        "weighted": 6.944256495029471,
+        "weighted_square": 208.32769485088414,
+        "weight": 0.16536443054178926,
+        "wa_contribution": 4.960932916253678,
+        "rms_square_contribution": 148.82798748761033
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.3811713860529925,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.3811713860529925,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.9411764705882353,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.3811713860529925,
+        "priority": 50.0,
+        "weighted": 19.058569302649627,
+        "weighted_square": 952.9284651324813,
+        "weight": 0.27230642721187437,
+        "wa_contribution": 13.615321360593718,
+        "rms_square_contribution": 680.7660680296859
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.02659699357686586,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.02659699357686586,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.5,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.02659699357686586,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.0024726231566347748,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.0024726231566347748,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.23147521650098238,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.02659699357686586,
+        "priority": 57.0,
+        "weighted": 1.516028633881354,
+        "weighted_square": 86.41363213123718,
+        "weight": 0.019000723980069738,
+        "wa_contribution": 1.083041266863975,
+        "rms_square_contribution": 61.733352211246576
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.02659699357686586,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.02659699357686586,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.3811713860529925,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.02659699357686586,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.0024726231566347748,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.0024726231566347748,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.9411764705882353,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.02659699357686586,
+        "priority": 82.0,
+        "weighted": 2.1809534733030005,
+        "weighted_square": 178.83818481084603,
+        "weight": 0.019000723980069738,
+        "wa_contribution": 1.5580593663657185,
+        "rms_square_contribution": 127.76086804198891
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.0024726231566347748,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.0024726231566347748,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.02659699357686586,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0024726231566347748,
+        "priority": 100.0,
+        "weighted": 0.24726231566347748,
+        "weighted_square": 24.72623156634775,
+        "weight": 0.0017664263432695209,
+        "wa_contribution": 0.1766426343269521,
+        "rms_square_contribution": 17.664263432695208
+      }
+    ],
+    "alpha_sum": 1.3997884293653238,
+    "weighted_sum": 42.44707022052693,
+    "weighted_square_sum": 1763.7342084917964,
+    "wa": 30.323918479432493,
+    "rms": 35.49648662302987
+  },
+  {
+    "incident": {
+      "id": "INC-003",
+      "impact": 60.0,
+      "urgency": 6.0,
+      "description": "Задержка формирования аналитических отчётов",
+      "justification": "Отчёты нужны 150 аналитикам, 90 ожидают результат. Можно использовать вчерашние данные, но подготовка решений существенно затруднена.",
+      "total_users": 150,
+      "affected_users": 90
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.014774031693273055,
+        "Medium": 0.8569968914352789,
+        "High": 0.14185106490048782
+      },
+      "urgency": {
+        "Low": 0.02659699357686586,
+        "Medium": 0.9411764705882353,
+        "High": 0.23147521650098238
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.014774031693273055,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.014774031693273055,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.02659699357686586,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.014774031693273055,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.011251559656173237,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.014774031693273055,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.014774031693273055,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.9411764705882353,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.014774031693273055,
+        "priority": 25.0,
+        "weighted": 0.3693507923318264,
+        "weighted_square": 9.23376980829566,
+        "weight": 0.011251559656173237,
+        "wa_contribution": 0.28128899140433095,
+        "rms_square_contribution": 7.032224785108273
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.02659699357686586,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.02659699357686586,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.02659699357686586,
+        "priority": 30.0,
+        "weighted": 0.7979098073059758,
+        "weighted_square": 23.937294219179275,
+        "weight": 0.02025565303485989,
+        "wa_contribution": 0.6076695910457968,
+        "rms_square_contribution": 18.230087731373903
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.8569968914352789,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.9411764705882353,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.8569968914352789,
+        "priority": 50.0,
+        "weighted": 42.849844571763946,
+        "weighted_square": 2142.492228588197,
+        "weight": 0.6526689430028451,
+        "wa_contribution": 32.63344715014225,
+        "rms_square_contribution": 1631.6723575071126
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.02659699357686586,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.014774031693273055,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.014774031693273055,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.23147521650098238,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.02659699357686586,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.14185106490048782,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.02659699357686586,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.02659699357686586,
+        "priority": 57.0,
+        "weighted": 1.516028633881354,
+        "weighted_square": 86.41363213123718,
+        "weight": 0.02025565303485989,
+        "wa_contribution": 1.154572222987014,
+        "rms_square_contribution": 65.8106167102598
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.23147521650098238,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.23147521650098238,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.8569968914352789,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.23147521650098238,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.14185106490048782,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.14185106490048782,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.9411764705882353,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.23147521650098238,
+        "priority": 82.0,
+        "weighted": 18.980967753080556,
+        "weighted_square": 1556.4393557526055,
+        "weight": 0.17628615272108059,
+        "wa_contribution": 14.455464523128608,
+        "rms_square_contribution": 1185.348090896546
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.14185106490048782,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.14185106490048782,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.23147521650098238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.14185106490048782,
+        "priority": 100.0,
+        "weighted": 14.185106490048781,
+        "weighted_square": 1418.5106490048781,
+        "weight": 0.108030478894008,
+        "wa_contribution": 10.803047889400801,
+        "rms_square_contribution": 1080.30478894008
+      }
+    ],
+    "alpha_sum": 1.313065223377027,
+    "weighted_sum": 78.69920804841244,
+    "weighted_square_sum": 5237.026929504393,
+    "wa": 59.9354903681088,
+    "rms": 63.15376605215623
+  },
+  {
+    "incident": {
+      "id": "INC-004",
+      "impact": 50.0,
+      "urgency": 7.0,
+      "description": "Снижение производительности CRM-системы",
+      "justification": "300 из 600 операторов медленно обслуживают клиентов. Полноценного обходного решения нет, очередь растёт.",
+      "total_users": 600,
+      "affected_users": 300
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.04742587317756679,
+        "Medium": 1.0,
+        "High": 0.04742587317756679
+      },
+      "urgency": {
+        "Low": 0.008162571153159897,
+        "Medium": 0.5,
+        "High": 0.5
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.008162571153159897,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.04742587317756679,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.008162571153159897,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.008162571153159897,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.007045185305966006,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.04742587317756679,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.04742587317756679,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.04742587317756679,
+        "priority": 25.0,
+        "weighted": 1.1856468294391698,
+        "weighted_square": 29.641170735979244,
+        "weight": 0.04093367868577227,
+        "wa_contribution": 1.023341967144307,
+        "rms_square_contribution": 25.583549178607672
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.008162571153159897,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.008162571153159897,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.008162571153159897,
+        "priority": 30.0,
+        "weighted": 0.2448771345947969,
+        "weighted_square": 7.346314037843907,
+        "weight": 0.007045185305966006,
+        "wa_contribution": 0.21135555917898016,
+        "rms_square_contribution": 6.340666775369405
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.5,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 1.0,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.5,
+        "priority": 50.0,
+        "weighted": 25.0,
+        "weighted_square": 1250.0,
+        "weight": 0.43155429666537554,
+        "wa_contribution": 21.577714833268775,
+        "rms_square_contribution": 1078.885741663439
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.04742587317756679,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.04742587317756679,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.04742587317756679,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.5,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.008162571153159897,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.04742587317756679,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.008162571153159897,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.04742587317756679,
+        "priority": 57.0,
+        "weighted": 2.7032747711213068,
+        "weighted_square": 154.08666195391447,
+        "weight": 0.04093367868577227,
+        "wa_contribution": 2.3332196850890194,
+        "rms_square_contribution": 132.99352205007412
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.5,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.5,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 1.0,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.5,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.04742587317756679,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.04742587317756679,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.5,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.5,
+        "priority": 82.0,
+        "weighted": 41.0,
+        "weighted_square": 3362.0,
+        "weight": 0.43155429666537554,
+        "wa_contribution": 35.38745232656079,
+        "rms_square_contribution": 2901.771090777985
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.04742587317756679,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.04742587317756679,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.04742587317756679,
+        "priority": 100.0,
+        "weighted": 4.742587317756679,
+        "weighted_square": 474.2587317756679,
+        "weight": 0.04093367868577227,
+        "wa_contribution": 4.093367868577228,
+        "rms_square_contribution": 409.33678685772276
+      }
+    ],
+    "alpha_sum": 1.1586027618390202,
+    "weighted_sum": 74.87638605291195,
+    "weighted_square_sum": 5277.3328785034055,
+    "wa": 64.6264522398191,
+    "rms": 67.4900833997351
+  },
+  {
+    "incident": {
+      "id": "INC-005",
+      "impact": 20.0,
+      "urgency": 8.0,
+      "description": "Недоступность VPN для части удалённых сотрудников",
+      "justification": "У 80 из 400 удалённых сотрудников нет доступа к рабочим системам. Альтернативного защищённого канала нет; срочность высока при небольшом масштабе.",
+      "total_users": 400,
+      "affected_users": 80
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.6456563062257954,
+        "Medium": 0.24935220877729616,
+        "High": 0.0013585199504289594
+      },
+      "urgency": {
+        "Low": 0.0024726231566347748,
+        "Medium": 0.16494845360824734,
+        "High": 0.7685247834990175
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.0024726231566347748,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.6456563062257954,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0024726231566347748,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0024726231566347748,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.002008288420654801,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.16494845360824734,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.6456563062257954,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.16494845360824734,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.16494845360824734,
+        "priority": 25.0,
+        "weighted": 4.123711340206183,
+        "weighted_square": 103.09278350515459,
+        "weight": 0.13397272790941872,
+        "wa_contribution": 3.3493181977354682,
+        "rms_square_contribution": 83.7329549433867
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.0024726231566347748,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.24935220877729616,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0024726231566347748,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0024726231566347748,
+        "priority": 30.0,
+        "weighted": 0.07417869469904324,
+        "weighted_square": 2.2253608409712973,
+        "weight": 0.002008288420654801,
+        "wa_contribution": 0.06024865261964403,
+        "rms_square_contribution": 1.8074595785893208
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.16494845360824734,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.24935220877729616,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.16494845360824734,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.16494845360824734,
+        "priority": 50.0,
+        "weighted": 8.247422680412367,
+        "weighted_square": 412.37113402061834,
+        "weight": 0.13397272790941872,
+        "wa_contribution": 6.6986363954709365,
+        "rms_square_contribution": 334.9318197735468
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.6456563062257954,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.6456563062257954,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.6456563062257954,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.7685247834990175,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.0013585199504289594,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.0013585199504289594,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.0024726231566347748,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.6456563062257954,
+        "priority": 57.0,
+        "weighted": 36.802409454870336,
+        "weighted_square": 2097.737338927609,
+        "weight": 0.524408290861745,
+        "wa_contribution": 29.891272579119466,
+        "rms_square_contribution": 1703.8025370098096
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.24935220877729616,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.24935220877729616,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.24935220877729616,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.7685247834990175,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.0013585199504289594,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.0013585199504289594,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.16494845360824734,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.24935220877729616,
+        "priority": 82.0,
+        "weighted": 20.446881119738286,
+        "weighted_square": 1676.6442518185395,
+        "weight": 0.20252627344705806,
+        "wa_contribution": 16.607154422658763,
+        "rms_square_contribution": 1361.7866626580185
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.0013585199504289594,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.0013585199504289594,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.7685247834990175,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0013585199504289594,
+        "priority": 100.0,
+        "weighted": 0.13585199504289594,
+        "weighted_square": 13.585199504289594,
+        "weight": 0.0011034030310499124,
+        "wa_contribution": 0.11034030310499124,
+        "rms_square_contribution": 11.034030310499125
+      }
+    ],
+    "alpha_sum": 1.2312091884832848,
+    "weighted_sum": 69.8304552849691,
+    "weighted_square_sum": 4305.656068617182,
+    "wa": 56.71697055070927,
+    "rms": 59.136244928756255
+  },
+  {
+    "incident": {
+      "id": "INC-006",
+      "impact": 10.0,
+      "urgency": 3.0,
+      "description": "Недоступность кадрового портала",
+      "justification": "Сбой касается 180 сотрудников филиала. До ближайшего кадрового срока несколько дней, заявки можно отправить по почте.",
+      "total_users": 1800,
+      "affected_users": 180
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.8581489350995123,
+        "Medium": 0.08465798862252993,
+        "High": 0.00040956716498605043
+      },
+      "urgency": {
+        "Low": 0.5,
+        "Medium": 0.5,
+        "High": 0.008162571153159897
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.5,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.8581489350995123,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.5,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.4215671434618636,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.5,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.8581489350995123,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.5,
+        "priority": 25.0,
+        "weighted": 12.5,
+        "weighted_square": 312.5,
+        "weight": 0.4215671434618636,
+        "wa_contribution": 10.539178586546589,
+        "rms_square_contribution": 263.4794646636647
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.08465798862252993,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.08465798862252993,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.08465798862252993,
+        "priority": 30.0,
+        "weighted": 2.539739658675898,
+        "weighted_square": 76.19218976027693,
+        "weight": 0.07137805286965378,
+        "wa_contribution": 2.1413415860896134,
+        "rms_square_contribution": 64.2402475826884
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.08465798862252993,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.08465798862252993,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.5,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.08465798862252993,
+        "priority": 50.0,
+        "weighted": 4.232899431126497,
+        "weighted_square": 211.64497155632483,
+        "weight": 0.07137805286965378,
+        "wa_contribution": 3.568902643482689,
+        "rms_square_contribution": 178.44513217413444
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.008162571153159897,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.008162571153159897,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.8581489350995123,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.008162571153159897,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.00040956716498605043,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.00040956716498605043,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.5,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.008162571153159897,
+        "priority": 57.0,
+        "weighted": 0.4652665557301141,
+        "weighted_square": 26.520193676616504,
+        "weight": 0.006882143608683655,
+        "wa_contribution": 0.3922821856949683,
+        "rms_square_contribution": 22.360084584613194
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.008162571153159897,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.008162571153159897,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.08465798862252993,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.008162571153159897,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.00040956716498605043,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.00040956716498605043,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.5,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.008162571153159897,
+        "priority": 82.0,
+        "weighted": 0.6693308345591116,
+        "weighted_square": 54.88512843384715,
+        "weight": 0.006882143608683655,
+        "wa_contribution": 0.5643357759120597,
+        "rms_square_contribution": 46.2755336247889
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.00040956716498605043,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.00040956716498605043,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.008162571153159897,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.00040956716498605043,
+        "priority": 100.0,
+        "weighted": 0.04095671649860504,
+        "weighted_square": 4.095671649860504,
+        "weight": 0.00034532011959788615,
+        "wa_contribution": 0.03453201195978862,
+        "rms_square_contribution": 3.4532011959788615
+      }
+    ],
+    "alpha_sum": 1.1860506867163658,
+    "weighted_sum": 20.448193196590225,
+    "weighted_square_sum": 685.8381550769259,
+    "wa": 17.240572789685707,
+    "rms": 24.04690549376091
+  },
+  {
+    "incident": {
+      "id": "INC-007",
+      "impact": 40.0,
+      "urgency": 9.0,
+      "description": "Нарушение работы модуля ERP",
+      "justification": "У 100 из 250 пользователей ERP остановлена отгрузка. Срок отправки сегодня, заменить модуль вручную невозможно.",
+      "total_users": 250,
+      "affected_users": 100
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.14185106490048782,
+        "Medium": 0.8569968914352789,
+        "High": 0.014774031693273055
+      },
+      "urgency": {
+        "Low": 0.0007460288338366976,
+        "Medium": 0.058823529411764705,
+        "High": 0.9168273035060777
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.0007460288338366976,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.14185106490048782,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0007460288338366976,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0007460288338366976,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.0006585932645989488,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.058823529411764705,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.14185106490048782,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.058823529411764705,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.058823529411764705,
+        "priority": 25.0,
+        "weighted": 1.4705882352941175,
+        "weighted_square": 36.764705882352935,
+        "weight": 0.051929333711257845,
+        "wa_contribution": 1.298233342781446,
+        "rms_square_contribution": 32.45583356953615
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.0007460288338366976,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0007460288338366976,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0007460288338366976,
+        "priority": 30.0,
+        "weighted": 0.02238086501510093,
+        "weighted_square": 0.6714259504530279,
+        "weight": 0.0006585932645989488,
+        "wa_contribution": 0.019757797937968464,
+        "rms_square_contribution": 0.592733938139054
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.058823529411764705,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.8569968914352789,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.058823529411764705,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.058823529411764705,
+        "priority": 50.0,
+        "weighted": 2.941176470588235,
+        "weighted_square": 147.05882352941174,
+        "weight": 0.051929333711257845,
+        "wa_contribution": 2.596466685562892,
+        "rms_square_contribution": 129.8233342781446
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.14185106490048782,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.14185106490048782,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.14185106490048782,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.9168273035060777,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.0007460288338366976,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.014774031693273055,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.0007460288338366976,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.14185106490048782,
+        "priority": 57.0,
+        "weighted": 8.085510699327806,
+        "weighted_square": 460.87410986168493,
+        "weight": 0.12522593187075037,
+        "wa_contribution": 7.137878116632772,
+        "rms_square_contribution": 406.859052648068
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.8569968914352789,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.8569968914352789,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.8569968914352789,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.9168273035060777,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.014774031693273055,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.014774031693273055,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.058823529411764705,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.8569968914352789,
+        "priority": 82.0,
+        "weighted": 70.27374509769287,
+        "weighted_square": 5762.447098010815,
+        "weight": 0.7565557186025046,
+        "wa_contribution": 62.037568925405374,
+        "rms_square_contribution": 5087.0806518832405
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.014774031693273055,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.014774031693273055,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.9168273035060777,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.014774031693273055,
+        "priority": 100.0,
+        "weighted": 1.4774031693273055,
+        "weighted_square": 147.74031693273056,
+        "weight": 0.013042495575031498,
+        "wa_contribution": 1.3042495575031499,
+        "rms_square_contribution": 130.42495575031498
+      }
+    ],
+    "alpha_sum": 1.1327611045202426,
+    "weighted_sum": 84.27080453724543,
+    "weighted_square_sum": 6555.556480167448,
+    "wa": 74.3941544258236,
+    "rms": 76.07388883228886
+  },
+  {
+    "incident": {
+      "id": "INC-008",
+      "impact": 80.0,
+      "urgency": 5.0,
+      "description": "Задержки доставки корпоративной электронной почты",
+      "justification": "Задержки у 1600 из 2000 пользователей. Есть корпоративный мессенджер, но внешний обмен документами существенно замедлен.",
+      "total_users": 2000,
+      "affected_users": 1600
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.0013585199504289594,
+        "Medium": 0.24935220877729616,
+        "High": 0.6456563062257954
+      },
+      "urgency": {
+        "Low": 0.08317269649392238,
+        "Medium": 1.0,
+        "High": 0.08317269649392238
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.0013585199504289594,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.0013585199504289594,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.08317269649392238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0013585199504289594,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.001184159927210901,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.0013585199504289594,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.0013585199504289594,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 1.0,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0013585199504289594,
+        "priority": 25.0,
+        "weighted": 0.033962998760723985,
+        "weighted_square": 0.8490749690180996,
+        "weight": 0.001184159927210901,
+        "wa_contribution": 0.02960399818027253,
+        "rms_square_contribution": 0.7400999545068132
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.08317269649392238,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.24935220877729616,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.08317269649392238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.08317269649392238,
+        "priority": 30.0,
+        "weighted": 2.4951808948176715,
+        "weighted_square": 74.85542684453014,
+        "weight": 0.07249784899741729,
+        "wa_contribution": 2.1749354699225187,
+        "rms_square_contribution": 65.24806409767557
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.24935220877729616,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.24935220877729616,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 1.0,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.24935220877729616,
+        "priority": 50.0,
+        "weighted": 12.467610438864808,
+        "weighted_square": 623.3805219432404,
+        "weight": 0.21734895634205934,
+        "wa_contribution": 10.867447817102967,
+        "rms_square_contribution": 543.3723908551483
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.08317269649392238,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.0013585199504289594,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.0013585199504289594,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.08317269649392238,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.08317269649392238,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.6456563062257954,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.08317269649392238,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.08317269649392238,
+        "priority": 57.0,
+        "weighted": 4.740843700153576,
+        "weighted_square": 270.2280909087538,
+        "weight": 0.07249784899741729,
+        "wa_contribution": 4.132377392852786,
+        "rms_square_contribution": 235.54551139260877
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.6456563062257954,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.08317269649392238,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.24935220877729616,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.08317269649392238,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.6456563062257954,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.6456563062257954,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 1.0,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.6456563062257954,
+        "priority": 82.0,
+        "weighted": 52.94381711051522,
+        "weighted_square": 4341.393003062248,
+        "weight": 0.562789176811267,
+        "wa_contribution": 46.14871249852389,
+        "rms_square_contribution": 3784.194424878959
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.08317269649392238,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.6456563062257954,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.08317269649392238,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.08317269649392238,
+        "priority": 100.0,
+        "weighted": 8.317269649392237,
+        "weighted_square": 831.7269649392238,
+        "weight": 0.07249784899741729,
+        "wa_contribution": 7.249784899741729,
+        "rms_square_contribution": 724.9784899741729
+      }
+    ],
+    "alpha_sum": 1.1472436443857166,
+    "weighted_sum": 80.99868479250424,
+    "weighted_square_sum": 6142.433082667014,
+    "wa": 70.60286207632417,
+    "rms": 73.1715722200437
+  },
+  {
+    "incident": {
+      "id": "INC-009",
+      "impact": 35.0,
+      "urgency": 9.0,
+      "description": "Нарушения работы системы аутентификации",
+      "justification": "700 из 2000 пользователей не могут войти; среди них сотрудники критических служб. Обход входа недопустим, рабочие операции остановлены.",
+      "total_users": 2000,
+      "affected_users": 700
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.23147521650098238,
+        "Medium": 0.7066482778577162,
+        "High": 0.008162571153159897
+      },
+      "urgency": {
+        "Low": 0.0007460288338366976,
+        "Medium": 0.058823529411764705,
+        "High": 0.9168273035060777
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.0007460288338366976,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.23147521650098238,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0007460288338366976,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0007460288338366976,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.0007002170086069489,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.058823529411764705,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.23147521650098238,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.058823529411764705,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.058823529411764705,
+        "priority": 25.0,
+        "weighted": 1.4705882352941175,
+        "weighted_square": 36.764705882352935,
+        "weight": 0.05521131882876379,
+        "wa_contribution": 1.3802829707190947,
+        "rms_square_contribution": 34.507074267977366
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.0007460288338366976,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.7066482778577162,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.0007460288338366976,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.0007460288338366976,
+        "priority": 30.0,
+        "weighted": 0.02238086501510093,
+        "weighted_square": 0.6714259504530279,
+        "weight": 0.0007002170086069489,
+        "wa_contribution": 0.021006510258208468,
+        "rms_square_contribution": 0.630195307746254
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.058823529411764705,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.7066482778577162,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.058823529411764705,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.058823529411764705,
+        "priority": 50.0,
+        "weighted": 2.941176470588235,
+        "weighted_square": 147.05882352941174,
+        "weight": 0.05521131882876379,
+        "wa_contribution": 2.7605659414381893,
+        "rms_square_contribution": 138.02829707190946
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.23147521650098238,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.23147521650098238,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.23147521650098238,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.9168273035060777,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.0007460288338366976,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.008162571153159897,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.0007460288338366976,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.23147521650098238,
+        "priority": 57.0,
+        "weighted": 13.194087340555996,
+        "weighted_square": 752.0629784116918,
+        "weight": 0.21726088364627866,
+        "wa_contribution": 12.383870367837883,
+        "rms_square_contribution": 705.8806109667594
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.7066482778577162,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.7066482778577162,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.7066482778577162,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.9168273035060777,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.008162571153159897,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.008162571153159897,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.058823529411764705,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.7066482778577162,
+        "priority": 82.0,
+        "weighted": 57.94515878433273,
+        "weighted_square": 4751.503020315284,
+        "weight": 0.663254717266187,
+        "wa_contribution": 54.38688681582733,
+        "rms_square_contribution": 4459.724718897842
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.008162571153159897,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.008162571153159897,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.9168273035060777,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.008162571153159897,
+        "priority": 100.0,
+        "weighted": 0.8162571153159897,
+        "weighted_square": 81.62571153159897,
+        "weight": 0.00766132741279288,
+        "wa_contribution": 0.766132741279288,
+        "rms_square_contribution": 76.61327412792879
+      }
+    ],
+    "alpha_sum": 1.0654251820030614,
+    "weighted_sum": 76.38964881110218,
+    "weighted_square_sum": 5769.686665620792,
+    "wa": 71.69874534735999,
+    "rms": 73.58929385882271
+  },
+  {
+    "incident": {
+      "id": "INC-010",
+      "impact": 100.0,
+      "urgency": 10.0,
+      "description": "Полная недоступность критически важного сервиса организации",
+      "justification": "Сервис недоступен всем 1200 активным пользователям; основной процесс организации остановлен, обходного пути нет.",
+      "total_users": 1200,
+      "affected_users": 1200
+    },
+    "operators": "minmax",
+    "memberships": {
+      "impact": {
+        "Low": 0.00012339457598623172,
+        "Medium": 0.02110965645367106,
+        "High": 0.9525741268224334
+      },
+      "urgency": {
+        "Low": 0.00022481677023329527,
+        "Medium": 0.024960998439937605,
+        "High": 0.973403006423134
+      }
+    },
+    "rules": [
+      {
+        "id": "R1",
+        "tree": {
+          "condition": "(impact.Low И urgency.Low)",
+          "value": 0.00012339457598623172,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.00012339457598623172,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.00022481677023329527,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.00012339457598623172,
+        "priority": 0.0,
+        "weighted": 0.0,
+        "weighted_square": 0.0,
+        "weight": 0.0001234759213788949,
+        "wa_contribution": 0.0,
+        "rms_square_contribution": 0.0
+      },
+      {
+        "id": "R2",
+        "tree": {
+          "condition": "(impact.Low И urgency.Medium)",
+          "value": 0.00012339457598623172,
+          "children": [
+            {
+              "condition": "impact.Low",
+              "value": 0.00012339457598623172,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.024960998439937605,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.00012339457598623172,
+        "priority": 25.0,
+        "weighted": 0.003084864399655793,
+        "weighted_square": 0.07712160999139482,
+        "weight": 0.0001234759213788949,
+        "wa_contribution": 0.0030868980344723723,
+        "rms_square_contribution": 0.07717245086180931
+      },
+      {
+        "id": "R3",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Low)",
+          "value": 0.00022481677023329527,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.02110965645367106,
+              "children": []
+            },
+            {
+              "condition": "urgency.Low",
+              "value": 0.00022481677023329527,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.00022481677023329527,
+        "priority": 30.0,
+        "weighted": 0.006744503106998858,
+        "weighted_square": 0.20233509320996576,
+        "weight": 0.0002249649761678408,
+        "wa_contribution": 0.006748949285035224,
+        "rms_square_contribution": 0.20246847855105674
+      },
+      {
+        "id": "R4",
+        "tree": {
+          "condition": "(impact.Medium И urgency.Medium)",
+          "value": 0.02110965645367106,
+          "children": [
+            {
+              "condition": "impact.Medium",
+              "value": 0.02110965645367106,
+              "children": []
+            },
+            {
+              "condition": "urgency.Medium",
+              "value": 0.024960998439937605,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.02110965645367106,
+        "priority": 50.0,
+        "weighted": 1.055482822683553,
+        "weighted_square": 52.774141134177654,
+        "weight": 0.021123572570157415,
+        "wa_contribution": 1.0561786285078707,
+        "rms_square_contribution": 52.80893142539354
+      },
+      {
+        "id": "R5",
+        "tree": {
+          "condition": "((impact.Low И urgency.High) ИЛИ (impact.High И urgency.Low))",
+          "value": 0.00022481677023329527,
+          "children": [
+            {
+              "condition": "(impact.Low И urgency.High)",
+              "value": 0.00012339457598623172,
+              "children": [
+                {
+                  "condition": "impact.Low",
+                  "value": 0.00012339457598623172,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.973403006423134,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Low)",
+              "value": 0.00022481677023329527,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.9525741268224334,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Low",
+                  "value": 0.00022481677023329527,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.00022481677023329527,
+        "priority": 57.0,
+        "weighted": 0.01281455590329783,
+        "weighted_square": 0.7304296864879763,
+        "weight": 0.0002249649761678408,
+        "wa_contribution": 0.012823003641566926,
+        "rms_square_contribution": 0.7309112075693148
+      },
+      {
+        "id": "R6",
+        "tree": {
+          "condition": "((impact.Medium И urgency.High) ИЛИ (impact.High И urgency.Medium))",
+          "value": 0.024960998439937605,
+          "children": [
+            {
+              "condition": "(impact.Medium И urgency.High)",
+              "value": 0.02110965645367106,
+              "children": [
+                {
+                  "condition": "impact.Medium",
+                  "value": 0.02110965645367106,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.High",
+                  "value": 0.973403006423134,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "condition": "(impact.High И urgency.Medium)",
+              "value": 0.024960998439937605,
+              "children": [
+                {
+                  "condition": "impact.High",
+                  "value": 0.9525741268224334,
+                  "children": []
+                },
+                {
+                  "condition": "urgency.Medium",
+                  "value": 0.024960998439937605,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "alpha": 0.024960998439937605,
+        "priority": 82.0,
+        "weighted": 2.0468018720748837,
+        "weighted_square": 167.83775351014046,
+        "weight": 0.024977453476175082,
+        "wa_contribution": 2.0481511850463567,
+        "rms_square_contribution": 167.94839717380125
+      },
+      {
+        "id": "R7",
+        "tree": {
+          "condition": "(impact.High И urgency.High)",
+          "value": 0.9525741268224334,
+          "children": [
+            {
+              "condition": "impact.High",
+              "value": 0.9525741268224334,
+              "children": []
+            },
+            {
+              "condition": "urgency.High",
+              "value": 0.973403006423134,
+              "children": []
+            }
+          ]
+        },
+        "alpha": 0.9525741268224334,
+        "priority": 100.0,
+        "weighted": 95.25741268224334,
+        "weighted_square": 9525.741268224334,
+        "weight": 0.9532020921585741,
+        "wa_contribution": 95.3202092158574,
+        "rms_square_contribution": 9532.020921585741
+      }
+    ],
+    "alpha_sum": 0.9993412044084811,
+    "weighted_sum": 98.38234130041172,
+    "weighted_square_sum": 9747.363049258342,
+    "wa": 98.4471978803727,
+    "rms": 98.76127177351412
+  }
+]
